@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="msg-container hide">
+        <div class="winner-box">
+            <p id="msg">WINNER</p>
+            <button id="new-game">🎮 Play Again</button>
+        </div>
+    </div>
+    
+    <main>
+        <div class="header">
+            <h1>🎮 TIC TAC TOE 🎮</h1>
+            <div class="turn-indicator">
+                <span id="turn-text">Player O's Turn</span>
+                <div class="player-icons">
+                    <span id="player-o" class="active">O</span>
+                    <span class="vs">vs</span>
+                    <span id="player-x">X</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="game">
+                <button class="box1" data-index="0"></button>
+                <button class="box1" data-index="1"></button>
+                <button class="box1" data-index="2"></button>
+                <button class="box1" data-index="3"></button>
+                <button class="box1" data-index="4"></button>
+                <button class="box1" data-index="5"></button>
+                <button class="box1" data-index="6"></button>
+                <button class="box1" data-index="7"></button>
+                <button class="box1" data-index="8"></button>
+            </div>
+            
+            <div class="controls">
+                <button id="reset-game" class="btn-reset">↻ Reset Game</button>
+            </div>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
